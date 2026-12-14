@@ -65,6 +65,10 @@ Middleware library for communication with Thales Secure Elements using T=1 proto
 | `T1_REQUEST_RELEASE` | 0x06 | Release request (GP only) |
 | `T1_REQUEST_SWR` | 0x0F | Software Reset (GP only) |
 
+**Multi-threading**: a global mutex protects the calls when the library is built
+with `MULTI_THREADING` (off in `Android.bp`). Do not
+use the same context from several threads.
+
 ## License
 
 Copyright ©2017-2026 Thales. All Rights Reserved.
