@@ -1,0 +1,9 @@
+CMakeCache.txt
+CMakeFiles/
+CTestTestfile.cmake
+Makefile
+Testing/
+cmake_install.cmake
+*libse-thales.a
+*libse-thalesConfig.cmake
+*libse-thalesConfigVersion.cmake
